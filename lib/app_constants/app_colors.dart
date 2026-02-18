@@ -1,0 +1,40 @@
+import 'package:flutter/material.dart';
+
+class AppColors {
+  static const transparent = Colors.transparent;
+  static Color primaryColor = const Color(0xff000000);
+  static Color darkSkyColor = const Color(0xff4DC6FD);
+  static Color darkTealColor = const Color(0xff0C5870);
+  static Color whiteColor = const Color(0xffffffff);
+  static Color lightGrayColor = const Color(0xffCBCBCB);
+  static Color blackColor = const Color(0xff000000);
+  static Color redColor = const Color(0xffFF0000);
+  static Color greyColor = const Color(0xFF737373);
+  static Color greyColor1 = const Color(0xFFAFAFAF);
+  static Color borderColor = const Color(0xFF9EB2D2);
+  static Color lightSkyColor = const Color(0xFFF0F5FF);
+  static Color orangeColor = const Color(0xFFF57E29);
+  static Color indigoColor = const Color(0xFF765CE7);
+  static Color orangeDarkColor = const Color(0xFFFF3F25);
+  static Color orangeDarkColor1 = const Color(0xFFE33A2D);
+  static Color orangeDarkColor2 = const Color(0xFFCE0B0B);
+  static Color tealColor = const Color(0xFF469187);
+  static Color greenColor = const Color(0xFF31A13C);
+  static Color orangeColor1 = const Color(0xFFF38B15);
+  static Color lightOrangeColor2 = const Color(0xFFF94747);
+  static Color redColor2 = const Color(0xFFD21818);
+  static Color lightOrange = const Color(0xFFF8BD00);
+  static Color lightGreen = const Color(0xFFC9F6CE);
+  static Color lightBlueColor = const Color(0xFFE6EAFF);
+  static Color grayColor1 = const Color(0xFFf9fafb);
+  static Color darkYellow = const Color(0xFFAA6B04);
+  static Color lightSky = const Color(0xFFC7D5FF);
+  static Color borderGrayColor = const Color(0xffc474747);
+  static Color lightGreenColor = const Color(0xFF34BD78);
+  static Color darkGreenColor = const Color(0xFF075E0D);
+  static Color darkBlueColor1 = const Color(0xFF1961BF);
+  static Color darkGrayColor = const Color(0xFF212121);
+  static Color darkGrayColor1 = const Color(0xFFAFAFAF);
+  static Color lightWhite = const Color(0xFFF7F9FF);
+  static Color lightYellow = const Color(0xFFFFF231);
+}
